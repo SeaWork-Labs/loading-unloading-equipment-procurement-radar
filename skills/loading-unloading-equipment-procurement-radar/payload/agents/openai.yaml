@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "装卸设备招投标采购机会雷达"
+display_name_en: "Loading and Unloading Equipment Procurement Radar"
+short_description: "发现装卸设备采购、租赁、维保、改造与配件机会"
+description: "查询港口、铁路、仓储和厂矿等场景的装卸设备采购、租赁、维保、改造及配件公告；默认全国近30天第1页，分析最多5页样本。"
+default_prompt: "使用 $loading-unloading-equipment-procurement-radar 查找装卸设备招投标采购机会，按公告原文核验设备类型、参数、采购形态和金额口径。"
+examples_zh:
+  - "查全国近30天装卸设备招投标采购公告，先看第1页。"
+  - "查山东港口、铁路、仓储和厂矿装卸设备项目，区分整机采购、租赁、维保、改造与配件。"
+  - "分析近6个月装卸设备公告的地区、设备类型、应用场景和采购阶段分布，说明样本范围。"
+examples_en:
+  - "Find nationwide loading and unloading equipment tenders from the past 30 days, starting with page one."
+  - "Find loading and unloading equipment projects in Shandong ports, rail terminals, warehouses, and industrial sites, separating purchases, rentals, maintenance, retrofits, and parts."
+  - "Analyze the regional, equipment-type, application-scenario, and procurement-stage distribution of loading and unloading equipment notices over six months, stating the sample scope."
+interface:
+  display_name: "装卸设备招投标采购机会雷达"
+  short_description: "发现装卸设备采购、租赁、维保、改造与配件机会"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $loading-unloading-equipment-procurement-radar 查找装卸设备招投标采购机会。"
